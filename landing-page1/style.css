@@ -1,0 +1,67 @@
+.topbox {
+    display: flex;
+    flex-direction: column;
+background-color: black;
+color: white;
+padding: 50px;}
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    background-color:white;
+    color: black    
+}
+.services{
+    display:flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+} 
+
+.obja .obja .objc .{
+    
+}
+
+.obja {}
+.install-image{
+    width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    border-radius: 10%;
+
+}
+.objb {}
+.service-image{
+        width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    border-radius: 10%;
+
+}
+
+.objc {}
+.fencing-image{
+        width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    border-radius: 10%;
+}
+.objd{}
+.landscaping-image{
+    width: 100px;
+    height: 100px;
+    border: 2px solid blue;
+    border-radius: 10%;
+justify-content: center;
+}
+.quote{}
+
+.reviewbox {}
+
+.box {}
+
+.review {}
+
+.button {;
+}
