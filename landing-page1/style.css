@@ -1,28 +1,29 @@
+
+
+
 .topbox {
     display: flex;
     flex-direction: column;
 background-color: black;
 color: white;
-padding: 30px;}
+padding: 0px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
 .info {
     display: flex;
     flex-direction: column;
     justify-content: space-between; 
     background-color:white;
     color: black;
-    padding: 30px;
+    padding: 0px;
 }
 .services{
     display:flex;
     justify-content: space-between;
     padding: 10px;
+    border: 10px;
+
 }
- 
-
-
     
-
-
 .obja {}
 .install-image{
     width: 100px;
@@ -57,15 +58,26 @@ justify-content: center;
 }
 .quote{
     display: flex;
+    flex-direction: column;
     background-color: gainsboro;
     padding: 30px;
+    font-family: cursive;
 }
 
-.reviewbox {}
+.reviewbox {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    
 
-.box {}
-
-.review {}
-
-.button {;
+.inner-box {
+     display: flex;
+    background-color: rgb(49, 169, 216);
+    color: white;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 5px;
+    border: 15px;
+    margin: 30px;
+font-size: smaller;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
