@@ -1,13 +1,23 @@
-
-
+@font-face {
+    font-family: Roboto;
+    src: url("fonts/Roboto");
+}
+body {
+    margin: 0%;
+}
+.container {
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    margin: auto;
+    padding: 0% 20px;}
 
 .topbox {
     display: flex;
     flex-direction: column;
 background-color: black;
 color: white;
-padding: 0px;
-font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
+padding: 60px;}
 .info {
     display: flex;
     flex-direction: column;
@@ -24,7 +34,9 @@ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
 
 }
     
-.obja {}
+.obja {
+    text-align: center;
+}
 .install-image{
     width: 100px;
     height: 100px;
@@ -32,7 +44,7 @@ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
     border-radius: 10%;
 
 }
-.objb {}
+.objb {text-align: center;}
 .service-image{
         width: 100px;
     height: 100px;
@@ -41,14 +53,15 @@ font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;}
 
 }
 
-.objc {}
+.objc {text-align: center;}
 .fencing-image{
         width: 100px;
     height: 100px;
     border: 2px solid blue;
     border-radius: 10%;
+  
 }
-.objd{}
+.objd{text-align: center;}
 .landscaping-image{
     width: 100px;
     height: 100px;
@@ -79,5 +92,5 @@ justify-content: center;
     border: 15px;
     margin: 30px;
 font-size: smaller;
-font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-family:;
 }
